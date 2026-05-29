@@ -1,0 +1,6 @@
+{
+  "name": "Karan's Interior's",
+  "description": "Premium virtual showroom and interactive portfolio for Karan's Interior's, Davangere, featuring modular kitchens, wardrobes, false ceilings, customer reviews, and intelligent WhatsApp quote generator integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
